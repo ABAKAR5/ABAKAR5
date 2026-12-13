@@ -14,12 +14,15 @@ Passionné par le développement logiciel et l'architecture web, je conçois des
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![DjangoREST](https://img.shields.io/badge/Django_REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Frontend & Design**
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -35,7 +38,7 @@ Passionné par le développement logiciel et l'architecture web, je conçois des
 
 ### 🚀 Ce que je fais actuellement
 
-- 🔭 **Projets :** Développement de plateformes web full-stack (**Django REST Framework + React**) et intégration de solutions intelligentes (**RAG / Chatbots**).
+- 🔭 **Projets :** Développement de plateformes web full-stack (**Next.js / React + Django REST / Prisma**) et intégration de solutions intelligentes (**RAG / Chatbots**).
 - 🌱 **Perfectionnement :** Architecture logicielle, modélisation UML, déploiement Docker et bonnes pratiques DevOps.
 - 🤝 **Collaboration :** Ouvert aux projets open source, missions freelance et collaborations techniques.
 
